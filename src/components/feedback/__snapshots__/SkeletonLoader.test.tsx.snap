@@ -1,0 +1,165 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SkeletonLoader snapshots > card variant matches snapshot 1`] = `
+<div
+  aria-busy="true"
+  class="w-full max-w-sm"
+>
+  <div
+    aria-busy="true"
+    aria-label="Loading"
+    class="animate-pulse bg-gray-200 rounded h-48 w-full mb-4"
+    role="status"
+  />
+  <div
+    aria-busy="true"
+    aria-label="Loading"
+    class="animate-pulse bg-gray-200 rounded h-6 w-3/4 mb-2"
+    role="status"
+  />
+  <div
+    aria-busy="true"
+    aria-label="Loading"
+    class="animate-pulse bg-gray-200 rounded h-4 w-full mb-2"
+    role="status"
+  />
+  <div
+    aria-busy="true"
+    aria-label="Loading"
+    class="animate-pulse bg-gray-200 rounded h-4 w-5/6"
+    role="status"
+  />
+</div>
+`;
+
+exports[`SkeletonLoader snapshots > detail variant matches snapshot 1`] = `
+<div
+  aria-busy="true"
+  class="w-full"
+>
+  <div
+    class="mb-4 flex gap-4"
+  >
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-5 w-32"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-5 flex-1"
+      role="status"
+    />
+  </div>
+  <div
+    class="mb-4 flex gap-4"
+  >
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-5 w-32"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-5 flex-1"
+      role="status"
+    />
+  </div>
+</div>
+`;
+
+exports[`SkeletonLoader snapshots > table variant matches snapshot 1`] = `
+<div
+  aria-busy="true"
+  class="w-full"
+>
+  <div
+    class="mb-4 flex gap-4"
+  >
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-10 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-10 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-10 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-10 w-20"
+      role="status"
+    />
+  </div>
+  <div
+    class="mb-3 flex gap-4"
+  >
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-12 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-12 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-12 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-12 w-20"
+      role="status"
+    />
+  </div>
+  <div
+    class="mb-3 flex gap-4"
+  >
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-12 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-12 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-12 flex-1"
+      role="status"
+    />
+    <div
+      aria-busy="true"
+      aria-label="Loading"
+      class="animate-pulse bg-gray-200 rounded h-12 w-20"
+      role="status"
+    />
+  </div>
+</div>
+`;

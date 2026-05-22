@@ -1,0 +1,141 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot for error variant 1`] = `
+<span
+  aria-label="Error status: Failed"
+  class="inline-flex items-center rounded-full border font-medium bg-red-100 text-red-800 border-red-200 px-2.5 py-1 gap-1.5 text-sm"
+  role="status"
+>
+  <span
+    aria-hidden="true"
+    class="rounded-full bg-red-500 w-2 h-2 animate-[pulse-dot_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  />
+  <span>
+    Failed
+  </span>
+</span>
+`;
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot for info variant 1`] = `
+<span
+  aria-label="Info status: Processing"
+  class="inline-flex items-center rounded-full border font-medium bg-blue-100 text-blue-800 border-blue-200 px-2.5 py-1 gap-1.5 text-sm"
+  role="status"
+>
+  <span
+    aria-hidden="true"
+    class="rounded-full bg-blue-500 w-2 h-2 animate-[pulse-dot_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  />
+  <span>
+    Processing
+  </span>
+</span>
+`;
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot for large size 1`] = `
+<span
+  aria-label="Success status: Active"
+  class="inline-flex items-center rounded-full border font-medium bg-green-100 text-green-800 border-green-200 px-3 py-1.5 gap-2 text-base"
+  role="status"
+>
+  <span
+    aria-hidden="true"
+    class="rounded-full bg-green-500 w-2.5 h-2.5 animate-[pulse-dot_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  />
+  <span>
+    Active
+  </span>
+</span>
+`;
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot for medium size 1`] = `
+<span
+  aria-label="Success status: Active"
+  class="inline-flex items-center rounded-full border font-medium bg-green-100 text-green-800 border-green-200 px-2.5 py-1 gap-1.5 text-sm"
+  role="status"
+>
+  <span
+    aria-hidden="true"
+    class="rounded-full bg-green-500 w-2 h-2 animate-[pulse-dot_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  />
+  <span>
+    Active
+  </span>
+</span>
+`;
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot for neutral variant 1`] = `
+<span
+  aria-label="Neutral status: Draft"
+  class="inline-flex items-center rounded-full border font-medium bg-gray-100 text-gray-800 border-gray-200 px-2.5 py-1 gap-1.5 text-sm"
+  role="status"
+>
+  <span
+    aria-hidden="true"
+    class="rounded-full bg-gray-500 w-2 h-2 animate-[pulse-dot_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  />
+  <span>
+    Draft
+  </span>
+</span>
+`;
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot for small size 1`] = `
+<span
+  aria-label="Success status: Active"
+  class="inline-flex items-center rounded-full border font-medium bg-green-100 text-green-800 border-green-200 px-2 py-0.5 gap-1 text-xs"
+  role="status"
+>
+  <span
+    aria-hidden="true"
+    class="rounded-full bg-green-500 w-1.5 h-1.5 animate-[pulse-dot_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  />
+  <span>
+    Active
+  </span>
+</span>
+`;
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot for success variant 1`] = `
+<span
+  aria-label="Success status: Active"
+  class="inline-flex items-center rounded-full border font-medium bg-green-100 text-green-800 border-green-200 px-2.5 py-1 gap-1.5 text-sm"
+  role="status"
+>
+  <span
+    aria-hidden="true"
+    class="rounded-full bg-green-500 w-2 h-2 animate-[pulse-dot_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  />
+  <span>
+    Active
+  </span>
+</span>
+`;
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot for warning variant 1`] = `
+<span
+  aria-label="Warning status: Pending"
+  class="inline-flex items-center rounded-full border font-medium bg-amber-100 text-amber-800 border-amber-200 px-2.5 py-1 gap-1.5 text-sm"
+  role="status"
+>
+  <span
+    aria-hidden="true"
+    class="rounded-full bg-amber-500 w-2 h-2 animate-[pulse-dot_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  />
+  <span>
+    Pending
+  </span>
+</span>
+`;
+
+exports[`StatusBadge > Snapshot Tests > matches snapshot without pulse dot 1`] = `
+<span
+  aria-label="Success status: Active"
+  class="inline-flex items-center rounded-full border font-medium bg-green-100 text-green-800 border-green-200 px-2.5 py-1 gap-1.5 text-sm"
+  role="status"
+>
+  <span>
+    Active
+  </span>
+</span>
+`;

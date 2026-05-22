@@ -1,0 +1,160 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FilterTabs > Snapshot Tests > matches snapshot with counts 1`] = `
+<div
+  aria-label="Filter tabs"
+  class="flex flex-wrap gap-2"
+  role="tablist"
+>
+  <button
+    aria-controls="tabpanel-all"
+    aria-selected="true"
+    class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 bg-primary-500 text-white"
+    role="tab"
+    tabindex="0"
+    type="button"
+  >
+    <span>
+      All
+    </span>
+    <span
+      aria-label="42 items"
+      class="inline-flex items-center justify-center min-w-[1.5rem] h-6 px-2 rounded-full text-xs font-semibold bg-primary-600 text-white"
+    >
+      42
+    </span>
+  </button>
+  <button
+    aria-controls="tabpanel-active"
+    aria-selected="false"
+    class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 bg-gray-100 text-gray-700 hover:bg-gray-200"
+    role="tab"
+    tabindex="-1"
+    type="button"
+  >
+    <span>
+      Active
+    </span>
+    <span
+      aria-label="28 items"
+      class="inline-flex items-center justify-center min-w-[1.5rem] h-6 px-2 rounded-full text-xs font-semibold bg-gray-200 text-gray-700"
+    >
+      28
+    </span>
+  </button>
+  <button
+    aria-controls="tabpanel-pending"
+    aria-selected="false"
+    class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 bg-gray-100 text-gray-700 hover:bg-gray-200"
+    role="tab"
+    tabindex="-1"
+    type="button"
+  >
+    <span>
+      Pending
+    </span>
+    <span
+      aria-label="14 items"
+      class="inline-flex items-center justify-center min-w-[1.5rem] h-6 px-2 rounded-full text-xs font-semibold bg-gray-200 text-gray-700"
+    >
+      14
+    </span>
+  </button>
+</div>
+`;
+
+exports[`FilterTabs > Snapshot Tests > matches snapshot with different active tab 1`] = `
+<div
+  aria-label="Filter tabs"
+  class="flex flex-wrap gap-2"
+  role="tablist"
+>
+  <button
+    aria-controls="tabpanel-all"
+    aria-selected="false"
+    class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 bg-gray-100 text-gray-700 hover:bg-gray-200"
+    role="tab"
+    tabindex="-1"
+    type="button"
+  >
+    <span>
+      All
+    </span>
+    <span
+      aria-label="42 items"
+      class="inline-flex items-center justify-center min-w-[1.5rem] h-6 px-2 rounded-full text-xs font-semibold bg-gray-200 text-gray-700"
+    >
+      42
+    </span>
+  </button>
+  <button
+    aria-controls="tabpanel-active"
+    aria-selected="false"
+    class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 bg-gray-100 text-gray-700 hover:bg-gray-200"
+    role="tab"
+    tabindex="-1"
+    type="button"
+  >
+    <span>
+      Active
+    </span>
+    <span
+      aria-label="28 items"
+      class="inline-flex items-center justify-center min-w-[1.5rem] h-6 px-2 rounded-full text-xs font-semibold bg-gray-200 text-gray-700"
+    >
+      28
+    </span>
+  </button>
+  <button
+    aria-controls="tabpanel-pending"
+    aria-selected="true"
+    class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 bg-primary-500 text-white"
+    role="tab"
+    tabindex="0"
+    type="button"
+  >
+    <span>
+      Pending
+    </span>
+    <span
+      aria-label="14 items"
+      class="inline-flex items-center justify-center min-w-[1.5rem] h-6 px-2 rounded-full text-xs font-semibold bg-primary-600 text-white"
+    >
+      14
+    </span>
+  </button>
+</div>
+`;
+
+exports[`FilterTabs > Snapshot Tests > matches snapshot without counts 1`] = `
+<div
+  aria-label="Filter tabs"
+  class="flex flex-wrap gap-2"
+  role="tablist"
+>
+  <button
+    aria-controls="tabpanel-all"
+    aria-selected="true"
+    class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 bg-primary-500 text-white"
+    role="tab"
+    tabindex="0"
+    type="button"
+  >
+    <span>
+      All
+    </span>
+  </button>
+  <button
+    aria-controls="tabpanel-active"
+    aria-selected="false"
+    class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 bg-gray-100 text-gray-700 hover:bg-gray-200"
+    role="tab"
+    tabindex="-1"
+    type="button"
+  >
+    <span>
+      Active
+    </span>
+  </button>
+</div>
+`;
